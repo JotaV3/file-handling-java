@@ -41,7 +41,7 @@ Keyboard,80.00,3
 Generated file:
 
 ```text
-out/summary.txt
+out/summary.csv
 
 TV, 2000.0
 Mouse, 200.0
