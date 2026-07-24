@@ -21,9 +21,9 @@ public class FileManagement {
 
     public static void createNewFile(String[] items){
         new File(mainPath + "/out").mkdir();
-        String pathFile = mainPath + "/out/summary.txt";
+        String outputFile = mainPath + "/out/summary.csv";
 
-        try(BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(pathFile))){
+        try(BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(outputFile))){
             for(String item : items){
                 bufferedWriter.write(item);
                 bufferedWriter.newLine();
